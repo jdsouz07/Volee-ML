@@ -7,3 +7,9 @@ __pycache__/
 data/
 # Trained models: rebuilt by `make train`
 models/
+
+# Personal study notes (kept local only)
+GUIDE.md
+STUDY.md
+VOLEE_APP_STUDY.md
+pracitce.py

@@ -112,8 +112,8 @@
 <script src="model.js"></script>
 <script>
   // Related inputs are shown as one line. Overlapping features split credit
-  // between them, so one can carry a negative weight on its own (see GUIDE.md,
-  // "multicollinearity"); summed as a group, each line means what it says.
+  // between them, so one can carry a negative weight on its own
+  // (multicollinearity); summed as a group, each line means what it says.
   const GROUPS = {
     "Ratings": ["glicko_prob", "margin_prob", "rating_diff"],
     "Recent results and margins": ["form_diff", "games_share_diff", "momentum_diff"],
